@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto | Galería</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Mi Proyecto</h1>
+            <p>Un espacio para mostrar mis ideas e imágenes</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="gallery-section">
+            <h2>Galería de Imágenes</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1015/600/400" alt="Descripción de imagen 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1016/600/400" alt="Descripción de imagen 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1018/600/400" alt="Descripción de imagen 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1019/600/400" alt="Descripción de imagen 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1021/600/400" alt="Descripción de imagen 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1022/600/400" alt="Descripción de imagen 6">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="expanded-image">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mi Proyecto. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
